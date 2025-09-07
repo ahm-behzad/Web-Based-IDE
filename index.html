@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Web-Based IDE</title>
+</head>
+
+<body>
+    <section id="editor-section">
+        <textarea name="html" id="html-textarea"></textarea>
+        <textarea name="css" id="css-textarea"></textarea>
+        <textarea name="javascript" id="js-textarea"></textarea>
+    </section>
+
+    <section id="output-section">
+        <div id="html-output-container">
+            <iframe id="html-output"></iframe>
+        </div>
+
+        <div id="console">
+            <div id="console-name">
+                console
+            </div>
+            <div id="console-output"></div>
+        </div>
+    </section>
+</body>
+
+<script src="script.js"></script>
+
+</html>
